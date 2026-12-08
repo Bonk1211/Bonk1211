@@ -1,5 +1,5 @@
 <h1 align="center">👋 Hi, I'm Jia Le</h1>
-<h3 align="center">⚙️ Mechanical Engineering Student | Embedded Systems & AI Builder</h3>
+<h3 align="center">Mechanical Engineering · Applied AI · Embedded Systems</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&pause=1000&color=00F7A3&center=true&vCenter=true&width=500&lines=Designing+Machines+That+Think;Embedded+Systems+%2B+Edge+AI;Simulation-Driven+Engineering;From+CAD+to+Code" alt="Typing SVG" />
@@ -12,7 +12,8 @@
 - 🤖 I build at the intersection of **hardware, embedded systems, and AI** — from ESP32 mosquito traps to multi-agent fraud detection on AWS
 - ⚙️ Comfortable in both **SolidWorks FEA / Ansys CFD** and **Python / C++ / cloud AI pipelines**
 - 🏆 **National Champion** at SCA × ASHRAE UM · **Champion** at ESUM × RExharge · **1st Runner-Up** at AI Horizon Solution Challenge & ASEAN GeoAI Hackathon · **Golden Award** for PharmGuard
-- ⚡ Fun fact: I went from CFD-simulating airfoils to shipping a 5-agent AI scam-prevention system in the same year
+- 🔬 Research: Tiny Federated Learning and Domain Adaptation for Machinery Fault Diagnosis.
+- 💼 Experience: Data Science & Analytics internship at Intel Kulim, focusing on AI-assisted spare-parts review and engineering analytics.
 
 ---
 
@@ -20,8 +21,6 @@
 
 ### ⚙️ Mechanical Design & Simulation *(Proficient: SolidWorks FEA, AutoCAD; Working: Ansys Fluent CFD)*
 <p>
-  <img src="https://skillicons.dev/icons?i=&theme=dark&perline=7" />
-  <br/>
   <code>SolidWorks</code> · <code>AutoCAD</code> · <code>Fusion 360</code> · <code>Ansys Fluent</code> · <code>FEA</code> · <code>CFD</code> · <code>Mesh Analysis</code>
 </p>
 
@@ -79,7 +78,7 @@
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Bonk1211&bg_color=141321&color=00F7A3&line=00F7A3&point=FFFFFF&area=true&hide_border=true" />
 </p>
 
-*Last Updated: October 2026*
+*Last updated: December 2026*
 
 ---
 
@@ -96,3 +95,4 @@
 ![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ---
+
